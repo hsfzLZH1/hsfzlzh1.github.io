@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 640 320" role="img" aria-labelledby="title description">
+  <title id="title">A seven-color tiling by equal hexagons</title>
+  <desc id="description">Move right three steps and back one diagonal step to reach another center labeled zero. The dashed segment joins the two centers.</desc>
+  <defs>
+    <path id="cell" d="M0 -46.188 L40 -23.094 V23.094 L0 46.188 L-40 23.094 V-23.094 Z" stroke="white" stroke-width="2"/>
+    <g id="c0"><use xlink:href="#cell" fill="#166454"/><text y="8" fill="white">0</text></g>
+    <g id="c1"><use xlink:href="#cell" fill="#d3e8f4"/><text y="8" fill="#203236">1</text></g>
+    <g id="c2"><use xlink:href="#cell" fill="#f6e8a8"/><text y="8" fill="#203236">2</text></g>
+    <g id="c3"><use xlink:href="#cell" fill="#e2d5f7"/><text y="8" fill="#203236">3</text></g>
+    <g id="c4"><use xlink:href="#cell" fill="#f7c6a3"/><text y="8" fill="#203236">4</text></g>
+    <g id="c5"><use xlink:href="#cell" fill="#b4e4d5"/><text y="8" fill="#203236">5</text></g>
+    <g id="c6"><use xlink:href="#cell" fill="#f9d6df"/><text y="8" fill="#203236">6</text></g>
+  </defs>
+  <g font-family="system-ui, sans-serif" font-size="23" font-weight="600" text-anchor="middle">
+    <g transform="translate(0 -13.205)">
+      <use xlink:href="#c2" x="-20"/>
+      <use xlink:href="#c3" x="60"/>
+      <use xlink:href="#c4" x="140"/>
+      <use xlink:href="#c5" x="220"/>
+      <use xlink:href="#c6" x="300"/>
+      <use xlink:href="#c0" x="380"/>
+      <use xlink:href="#c1" x="460"/>
+      <use xlink:href="#c2" x="540"/>
+      <use xlink:href="#c3" x="620"/>
+    </g>
+    <g transform="translate(0 56.077)">
+      <use xlink:href="#c0" x="20"/>
+      <use xlink:href="#c1" x="100"/>
+      <use xlink:href="#c2" x="180"/>
+      <use xlink:href="#c3" x="260"/>
+      <use xlink:href="#c4" x="340"/>
+      <use xlink:href="#c5" x="420"/>
+      <use xlink:href="#c6" x="500"/>
+      <use xlink:href="#c0" x="580"/>
+      <use xlink:href="#c1" x="660"/>
+    </g>
+    <g transform="translate(0 125.359)">
+      <use xlink:href="#c4" x="-20"/>
+      <use xlink:href="#c5" x="60"/>
+      <use xlink:href="#c6" x="140"/>
+      <use xlink:href="#c0" x="220"/>
+      <use xlink:href="#c1" x="300"/>
+      <use xlink:href="#c2" x="380"/>
+      <use xlink:href="#c3" x="460"/>
+      <use xlink:href="#c4" x="540"/>
+      <use xlink:href="#c5" x="620"/>
+    </g>
+    <g transform="translate(0 194.641)">
+      <use xlink:href="#c2" x="20"/>
+      <use xlink:href="#c3" x="100"/>
+      <use xlink:href="#c4" x="180"/>
+      <use xlink:href="#c5" x="260"/>
+      <use xlink:href="#c6" x="340"/>
+      <use xlink:href="#c0" x="420"/>
+      <use xlink:href="#c1" x="500"/>
+      <use xlink:href="#c2" x="580"/>
+      <use xlink:href="#c3" x="660"/>
+    </g>
+    <g transform="translate(0 263.923)">
+      <use xlink:href="#c6" x="-20"/>
+      <use xlink:href="#c0" x="60"/>
+      <use xlink:href="#c1" x="140"/>
+      <use xlink:href="#c2" x="220"/>
+      <use xlink:href="#c3" x="300"/>
+      <use xlink:href="#c4" x="380"/>
+      <use xlink:href="#c5" x="460"/>
+      <use xlink:href="#c6" x="540"/>
+      <use xlink:href="#c0" x="620"/>
+    </g>
+    <g transform="translate(0 333.205)">
+      <use xlink:href="#c4" x="20"/>
+      <use xlink:href="#c5" x="100"/>
+      <use xlink:href="#c6" x="180"/>
+      <use xlink:href="#c0" x="260"/>
+      <use xlink:href="#c1" x="340"/>
+      <use xlink:href="#c2" x="420"/>
+      <use xlink:href="#c3" x="500"/>
+      <use xlink:href="#c4" x="580"/>
+      <use xlink:href="#c5" x="660"/>
+    </g>
+  </g>
+  <path d="M236 130.901 L404 189.099" stroke="white" stroke-width="6" stroke-linecap="round"/>
+  <path d="M236 130.901 L404 189.099" stroke="#153e36" stroke-width="3" stroke-dasharray="8 6"/>
+</svg>
